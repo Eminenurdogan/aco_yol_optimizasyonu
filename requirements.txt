@@ -1,0 +1,9 @@
+streamlit>=1.40
+googlemaps>=4.10
+python-dotenv>=1.0
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+folium>=0.17
+streamlit-folium>=0.22
+ipykernel>=6.29
