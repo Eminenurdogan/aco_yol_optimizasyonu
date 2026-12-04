@@ -7,3 +7,4 @@ matplotlib>=3.8
 folium>=0.17
 streamlit-folium>=0.22
 ipykernel>=6.29
+nbclient>=0.10

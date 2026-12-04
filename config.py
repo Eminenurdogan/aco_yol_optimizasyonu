@@ -27,7 +27,7 @@ ACO_VARSAYILAN = {
     "beta": 2.0,              # β: sezgisel bilginin (1/mesafe) etkisi
     "buharlasma": 0.1,        # ρ: her iterasyonda feromonun buharlaşma oranı (0-1)
     "Q": 100.0,               # bırakılan feromon miktarı sabiti
-    "elit_agirlik": 5.0,      # e: en iyi tura ekstra feromon (0 = klasik Ant System)
+    "elit_agirlik": 20.0,     # e: en iyi tura ekstra feromon (0 = klasik Ant System)
     "seed": 42,               # tekrar üretilebilir sonuç için rastgelelik tohumu
 }
 
