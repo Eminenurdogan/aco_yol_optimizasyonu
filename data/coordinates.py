@@ -17,7 +17,8 @@ Not: Mahalleler, Google Geocoding sonucunda "administrative_area_level_4"
 # Ekibin çıkış ve dönüş noktası (rotanın 0. elemanı)
 DEPOT = {
     "ad": "Elektrik Dağıtım - Uşak Binası (Depo)",
-    "adres": "Osmangazi Elektrik Dağıtım Uşak",
+    # Elektrik dağıtım şirketinin Uşak binasının açık adresi
+    "adres": "Halil Kaya Gedik Bulvarı No:145, Fevzi Çakmak, Uşak Merkez, Uşak",
 }
 
 # Arıza bildirimi gelen 15 mahalle
