@@ -18,13 +18,16 @@ FIGURE_KLASORU = PROJE_KLASORU / "figure"                          # kaydedilen 
 # ----------------------------------------------------------------------
 # ACO (Karınca Kolonisi) varsayılan parametreleri
 # ----------------------------------------------------------------------
+# Bu değerler, 16 noktalı Uşak verisinde parametre taraması yapılarak seçildi
+# (bkz. notebook "Parametre analizi" bölümü). Kesin optimuma ortalama ~%1-2 yakınlık.
 ACO_VARSAYILAN = {
-    "karinca_sayisi": 30,     # her iterasyonda tur atan karınca sayısı
-    "iterasyon_sayisi": 150,  # algoritmanın kaç tur döneceği
+    "karinca_sayisi": 50,     # her iterasyonda tur atan karınca sayısı
+    "iterasyon_sayisi": 300,  # algoritmanın kaç tur döneceği
     "alpha": 1.0,             # α: feromonun (geçmiş tecrübe) etkisi
-    "beta": 3.0,              # β: sezgisel bilginin (1/mesafe) etkisi
-    "buharlasma": 0.5,        # ρ: her iterasyonda feromonun buharlaşma oranı (0-1)
+    "beta": 2.0,              # β: sezgisel bilginin (1/mesafe) etkisi
+    "buharlasma": 0.1,        # ρ: her iterasyonda feromonun buharlaşma oranı (0-1)
     "Q": 100.0,               # bırakılan feromon miktarı sabiti
+    "elit_agirlik": 5.0,      # e: en iyi tura ekstra feromon (0 = klasik Ant System)
     "seed": 42,               # tekrar üretilebilir sonuç için rastgelelik tohumu
 }
 
