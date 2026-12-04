@@ -59,7 +59,7 @@ Dikilitaş → Karaağaç → Kemalöz → Cumhuriyet → Fatih → Atatürk →
 ## 🗂️ Proje Yapısı
 
 ```
-2412721052_Eminenurdogan_aco_yol_optimizasyonu/
+aco_yol_optimizasyonu/
 │
 ├── main.py                       # Streamlit ana uygulama dosyası
 ├── config.py                     # ACO parametre ayarları ve dosya yolları
@@ -93,8 +93,8 @@ Dikilitaş → Karaağaç → Kemalöz → Cumhuriyet → Fatih → Atatürk →
 
 ```bash
 # 1) Repoyu klonla
-git clone https://github.com/Eminenurdogan/2412721052_Eminenurdogan_aco_yol_optimizasyonu.git
-cd 2412721052_Eminenurdogan_aco_yol_optimizasyonu
+git clone https://github.com/Eminenurdogan/aco_yol_optimizasyonu.git
+cd aco_yol_optimizasyonu
 
 # 2) Sanal ortam oluştur ve kütüphaneleri kur
 python -m venv .venv
